@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://imaginative-rugelach-ce8e7a.netlify.app/sitemap.xml
